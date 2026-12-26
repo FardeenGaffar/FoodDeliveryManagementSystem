@@ -1,0 +1,10 @@
+﻿Project Announcement
+
+Khabar Bari
+Food Delivery Management System
+
+Our four-member team is introducing Khabar Bari, a C# Windows Forms application that connects customers, restaurants, riders and administrators.
+
+Customers can browse menus and track kitchen progress. Each restaurant manages its own menu and orders. Riders can accept deliveries and share location updates, and administrators can manage accounts and archive completed orders.
+
+The classroom demo uses a simulated route for rider tracking.

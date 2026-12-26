@@ -1,0 +1,202 @@
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+    <ProjectGuid>{DF96EFC0-D4FF-4DC5-95C5-106EA3C1E9FC}</ProjectGuid>
+    <ApplicationIcon>Art\KhabarBari.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KhabarBari</RootNamespace>
+    <AssemblyName>KhabarBari</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodePage>65001</CodePage>
+    <DebugSymbols Condition="'$(Configuration)'=='Debug'">true</DebugSymbols>
+    <DebugType Condition="'$(Configuration)'=='Debug'">full</DebugType>
+    <Optimize Condition="'$(Configuration)'=='Release'">true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Billing.cs" />
+    <Compile Include="DhakaAreas.cs" />
+    <None Include="Art\KhabarBari.ico" />
+    <Compile Include="Theme.cs" />
+    <Content Include="Theme.ini"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Compile Include="App.cs" />
+    <Compile Include="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RegisterForm.Designer.cs">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\RegisterForm.resx">
+      <DependentUpon>RegisterForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\BrowseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BrowseForm.Designer.cs">
+      <DependentUpon>BrowseForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\BrowseForm.resx">
+      <DependentUpon>BrowseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\MenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MenuForm.Designer.cs">
+      <DependentUpon>MenuForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MenuForm.resx">
+      <DependentUpon>MenuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\CartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CartForm.Designer.cs">
+      <DependentUpon>CartForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\CartForm.resx">
+      <DependentUpon>CartForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\MyOrdersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MyOrdersForm.Designer.cs">
+      <DependentUpon>MyOrdersForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MyOrdersForm.resx">
+      <DependentUpon>MyOrdersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\KitchenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\KitchenForm.Designer.cs">
+      <DependentUpon>KitchenForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\KitchenForm.resx">
+      <DependentUpon>KitchenForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\AvailableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AvailableForm.Designer.cs">
+      <DependentUpon>AvailableForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\AvailableForm.resx">
+      <DependentUpon>AvailableForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\DeliveryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DeliveryForm.Designer.cs">
+      <DependentUpon>DeliveryForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\DeliveryForm.resx">
+      <DependentUpon>DeliveryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\TrackingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TrackingForm.Designer.cs">
+      <DependentUpon>TrackingForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\TrackingForm.resx">
+      <DependentUpon>TrackingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\MenuManagerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MenuManagerForm.Designer.cs">
+      <DependentUpon>MenuManagerForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\MenuManagerForm.resx">
+      <DependentUpon>MenuManagerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\EditMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EditMenuForm.Designer.cs">
+      <DependentUpon>EditMenuForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\EditMenuForm.resx">
+      <DependentUpon>EditMenuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\OverviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\OverviewForm.Designer.cs">
+      <DependentUpon>OverviewForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\OverviewForm.resx">
+      <DependentUpon>OverviewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\RestaurantsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RestaurantsForm.Designer.cs">
+      <DependentUpon>RestaurantsForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\RestaurantsForm.resx">
+      <DependentUpon>RestaurantsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\RidersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RidersForm.Designer.cs">
+      <DependentUpon>RidersForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\RidersForm.resx">
+      <DependentUpon>RidersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\ArchiveForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ArchiveForm.Designer.cs">
+      <DependentUpon>ArchiveForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\ArchiveForm.resx">
+      <DependentUpon>ArchiveForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Forms\AccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AccountForm.Designer.cs">
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Forms\AccountForm.resx">
+      <DependentUpon>AccountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Store.Member01.Leader.cs" />
+    <Compile Include="Store.Member02.Customer.cs" />
+    <Compile Include="Store.Member03.Restaurant.cs" />
+    <Compile Include="Store.Member04.Delivery.cs" />
+    <Compile Include="Database.cs" />
+    <None Include="App.config" />
+    <None Include="Tests\Workflow.cs" />
+    <None Include="Tests\AdminWorkflow.cs" />
+    <Content Include="Art\*.png"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="SQLite.sql"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="SQLServer.sql"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

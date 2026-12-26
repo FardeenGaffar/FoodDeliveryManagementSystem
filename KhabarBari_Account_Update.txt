@@ -1,0 +1,13 @@
+﻿# KhabarBari account update | One account per file
+# Use a copy. Enter the current login email below to identify the account.
+# Specify NewEmail, NewPassword, or both. Empty fields keep the old values.
+# Recommended: leave NewPassword empty and enter it in the masked app fields.
+# If entered here, the password is plain text. Do not share this file.
+# Do not put the current password or admin confirmation password here.
+# Save as UTF-8. In KhabarBari go to Admin > Accounts > Load TXT.
+# Review the selected account and changes, enter your current admin password,
+# and click Save changes. Editing this file alone never changes the database.
+# Use 8 to 128 characters for a new password. Delete any filled copy after use.
+CurrentEmail=
+NewEmail=
+NewPassword=
