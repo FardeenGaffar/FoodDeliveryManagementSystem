@@ -34,10 +34,6 @@
 ### Sign In
 ![Sign In](docs/screenshots/Screenshot%201.png)
 
-### Customer Workspace
-**Browse Restaurants**
-![Browse Restaurants](docs/screenshots/Screenshot%203.jpg)
-
 **Cart & Checkout**
 ![Cart & Checkout](docs/screenshots/Screenshot%205.png)
 
@@ -62,5 +58,3 @@
 **Accounts Management**
 ![Accounts Management](docs/screenshots/Screenshot%2016.png)
 ```[cite: 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
-
-Once you upload these 9 image files into `docs/screenshots/` on GitHub and replace the contents of `README.md` with the code above, every image will display automatically on the repository homepage.
