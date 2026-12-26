@@ -1,0 +1,24 @@
+﻿Khabar Bari  •  Food Delivery Management System
+C# Windows Forms • .NET Framework 4.8
+
+পূর্ণ ZIP পেলে প্রথমে Extract All করো। সরাসরি ডেমোর জন্য Run ফোল্ডারে KhabarBari.exe চালাও।
+সোর্স এডিট করার জন্য KhabarBari.sln খোলো। Ctrl+Shift+B দিয়ে Build, F5 দিয়ে Run। সম্পাদিত কোড থেকে নতুন EXE পাবে KhabarBari/bin/Debug বা Release-এ।
+চার সদস্যের ZIP থেকে কাজ করলে লিডারের MERGE_GUIDE_BN.txt পড়ো। সদস্যের ZIP-এ Run কপি নেই। চারটি অংশ একত্র করলে পূর্ণ সোর্স পাওয়া যাবে।
+
+নতুন সংস্করণে Restaurant area থেকে দোকান ফিল্টার করো। All Dhaka-তে সব চালু রেস্টুরেন্ট দেখা যাবে। চেকআউটে House, road or building এবং Delivery area in Dhaka আলাদা করে লিখবে। ১২১টি নামের বাইরেও নিজের এলাকা লিখতে পারবে। কোনো সীমানা বা ভৌগোলিক দূরত্ব যাচাই করা হয় না।
+
+ঢাকাজুড়ে খাবার • এলাকা দিয়ে খুঁজতে Dhanmondi, Gulshan, Mirpur, Banani, Old Dhaka অথবা Uttara লেখো। নতুন দোকানের জন্য Admin → Restaurants → Area in Dhaka ঘরে এলাকার নাম লেখো। ডেমোর বাইরে অন্য এলাকার নামও ব্যবহার করা যাবে। আগের Khabar Bari ব্যবহার করলে অ্যাপ বন্ধ করে %LOCALAPPDATA%\KhabarBari ফোল্ডারের ব্যাকআপ রাখো। নতুন সংস্করণে Area যোগ হবে, আগের ডেলিভারি ঠিকানা একই থাকবে।
+
+ডেমো অ্যাকাউন্ট • নতুন ডেটাবেসে সবার পাসওয়ার্ড Bari1234
+Customer     customer@khabarbari.test
+Restaurant   shop1@khabarbari.test থেকে shop6@khabarbari.test
+Rider        rider1@khabarbari.test থেকে rider3@khabarbari.test
+Admin        admin@khabarbari.test
+
+১। Customer থেকে দুইটি Double cheese burger এবং একটি Mutton kacchi নাও। হিসাব ৭৩০ + ৪৪০ = ১,১৭০ টাকা। My orders থেকে পৃথক অর্ডারের Save itemized bill চাপলে TXT ফরম্যাটে হিসাব রাখতে পারবে।
+২। কিচেন, My orders, Available orders, My deliveries ও Admin overview-তে Find-এ অর্ডার নম্বর বা রেস্টুরেন্টের নাম লেখো। Active বাছলে Delivered বাদ যাবে। সব দেখতে Find খালি করে All statuses বেছে নাও।
+৩। একই Windows account-এ একাধিক কপি চালিয়ে পৃথক role দিয়ে লগইন করা যায়। Rider দিয়ে অর্ডার নাও। সংশ্লিষ্ট দোকানে ৫টি ক্লিকে রান্না ১০০% হলে Rider থেকে pickup, অবস্থান ও delivery নিশ্চিত করো।
+৪। Admin overview-তে দৃশ্যমান অর্ডারগুলোর ফিসহ যোগফল দেখাবে। এটি আদায়কৃত বিক্রির অঙ্ক নয়। Delivered অর্ডার Archive করে পুনরুদ্ধার করা যায়।
+৫। Theme.ini পাল্টে রং বদলাতে পারবে। Designer-এর নির্দেশনা START_HERE_BN.txt-এ। সদস্যদের Store.Member*.cs ফাইলগুলো একই Store class-এর অংশ।
+
+ডেটাবেস %LOCALAPPDATA%\KhabarBari\KhabarBari.db। এটি DineFlow থেকে আলাদা। ক্লাসের ডেমোর জন্য তৈরি। ম্যাপের চলাচল সিমুলেটেড। অনলাইন পেমেন্ট নেই।

@@ -1,0 +1,34 @@
+﻿Khabar Bari   |   Windows Forms Designer   |   C# • .NET Framework 4.8
+
+ডিজাইন দেখার সবচেয়ে সহজ উপায়
+
+১. ZIP ফাইলটি Extract All করে নতুন ফোল্ডারে রাখো। পুরোনো solution খুলবে না।
+২. Visual Studio 2022-তে .NET desktop development ও .NET Framework 4.8 targeting pack ইনস্টল থাকতে হবে।
+৩. KhabarBari.sln ওপেন করে Build > Build Solution (Ctrl+Shift+B) দাও।
+৪. Solution Explorer (Ctrl+Alt+L) থেকে KhabarBari > Forms > LoginForm.cs সিলেক্ট করে Shift+F7 চাপো। অথবা Right-click > View Designer।
+৫. Design পেজে Sign in বাটনে ডাবল-ক্লিক করলে LoginForm.cs-এর btnSignIn_Click খুলবে। ফর্মের খালি জায়গায় ডাবল-ক্লিক করলে Form Load খুলবে। F7 দিয়ে কোড ও Shift+F7 দিয়ে ডিজাইনে ফিরতে পারবে।
+৬. বাটন বা লেবেল মাউস দিয়ে সরাও। F4 দিয়ে Text, Font, BackColor ইত্যাদি বদলাও। নতুন control লাগলে Ctrl+Alt+X দিয়ে Toolbox খুলে টেনে বসাও। Properties-এর বজ্রচিহ্নে event দেখা যায়।
+৭. Ctrl+S দিয়ে সেভ করে F5 চাপো। নিজের পরিবর্তন দেখতে Visual Studio থেকে রান করো।
+
+কোন স্ক্রিন কোথায়
+
+LoginForm, RegisterForm                       সাইন ইন ও নতুন কাস্টমার
+BrowseForm, MenuForm, CartForm                রেস্টুরেন্ট, মেনু ও কার্ট
+MyOrdersForm, TrackingForm                    নিজের অর্ডার ও ট্র্যাকিং
+KitchenForm, MenuManagerForm                  রান্নার অগ্রগতি ও নিজের মেনু
+AvailableForm, DeliveryForm                   রাইডারের অর্ডার ও ডেলিভারি
+OverviewForm, RestaurantsForm, EditMenuForm   অ্যাডমিন ড্যাশবোর্ড ও রেস্টুরেন্ট
+RidersForm, ArchiveForm, AccountForm          রাইডার, আর্কাইভ ও লগইন পরিবর্তন
+
+প্রতিটি ফর্মের মূল .cs ফাইলে ইভেন্টের কোড। .Designer.cs এবং .resx Visual Studio পরিচালনা করে। এগুলো হাতে পরিবর্তন করার প্রয়োজন নেই।
+ডিজাইনে টেবিলের কলাম ও রেস্টুরেন্টের কার্ড দেখা যাবে। ডেটাবেসের রেকর্ড, লগইন অনুযায়ী তথ্য আর অর্ডারের অগ্রগতি রান করার পর আসে।
+Store.Member*.cs-এ মূল নিয়ম ও ডেটাবেসের কাজ, Database.cs-এ সংযোগ আর App.cs-এ স্ক্রিন বদলানোর কোড আছে।
+
+ডেমো
+
+Role বেছে Load demo details > Sign in দাও। Restaurant বেছে নির্দিষ্ট দোকান সিলেক্ট করো। Switch restaurant দিয়ে অন্য দোকানে ঢুকতে পারবে। নতুন বা পরিবর্তিত অ্যাকাউন্টের নিজের ইমেইল ও পাসওয়ার্ড লাগবে।
+আলাদা রোলে একসঙ্গে দেখতে একই কম্পিউটারে বিল্ড করার পর KhabarBari/bin/Debug ফোল্ডার থেকে একাধিক কপি চালানো যায়। Rider location একটি ডেমো রুট ও রাইডারের লেখা এলাকা দেখায়। ফোনের GPS যুক্ত নেই।
+
+ডেটা
+
+এই সংস্করণ নতুন %LOCALAPPDATA%\KhabarBari\KhabarBari.db ফাইল ব্যবহার করে। আগের DineFlow-এর অর্ডার ও লগইন এখানে নিজে থেকে আসবে না। প্রয়োজনীয় ডেটা থাকলে সব কপি বন্ধ করে আগে %LOCALAPPDATA%\KhabarBari ফোল্ডারের ব্যাকআপ রাখো। SQL Server ব্যবহার করলে README.txt দেখো।
