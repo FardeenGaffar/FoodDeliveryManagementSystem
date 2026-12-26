@@ -28,3 +28,39 @@
 | 2 | **NUR SOBAHANI BADHON** | `25-63192-3` | Customer workspace: Dhaka restaurant browsing, menu selection, multi-restaurant split checkout, order history & billing | `Store.Member02.Customer.cs`, `Forms/BrowseForm.cs`, `Forms/MenuForm.cs`, `Forms/CartForm.cs`, `Forms/MyOrdersForm.cs`, `Billing.cs`, `DhakaAreas.cs` |
 | 3 | **FATEMA RAHMAN ANHA** | `25-63194-3` | Kitchen preparation queue, menu controls, admin overview, restaurant/rider management, account security & archive restoration | `Store.Member03.Restaurant.cs`, `Forms/KitchenForm.cs`, `Forms/MenuManagerForm.cs`, `Forms/OverviewForm.cs`, `Forms/RestaurantsForm.cs`, `Forms/EditMenuForm.cs`, `Forms/RidersForm.cs`, `Forms/AccountForm.cs`, `Forms/ArchiveForm.cs` |
 | 4 | **HURE ZANNAT** | `25-63195-3` | Rider order acceptance, pickup & delivery workflow, live location updates & customer real-time tracking | `Store.Member04.Delivery.cs`, `Forms/AvailableForm.cs`, `Forms/DeliveryForm.cs`, `Forms/TrackingForm.cs` |
+
+## Screenshots
+
+### Sign In
+![Sign In](docs/screenshots/Screenshot%201.png)
+
+### Customer Workspace
+**Browse Restaurants**
+![Browse Restaurants](docs/screenshots/Screenshot%203.jpg)
+
+**Cart & Checkout**
+![Cart & Checkout](docs/screenshots/Screenshot%205.png)
+
+**Track Order**
+![Track Order](docs/screenshots/Screenshot%207.png)
+
+### Restaurant Workspace
+**Manage Menu**
+![Manage Menu](docs/screenshots/Screenshot%209.png)
+
+### Rider Workspace
+**My Deliveries**
+![My Deliveries](docs/screenshots/Screenshot%2011.png)
+
+### Admin Workspace
+**Restaurants Management**
+![Restaurants Management](docs/screenshots/Screenshot%2013.png)
+
+**Riders Management**
+![Riders Management](docs/screenshots/Screenshot%2015.png)
+
+**Accounts Management**
+![Accounts Management](docs/screenshots/Screenshot%2016.png)
+```[cite: 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+
+Once you upload these 9 image files into `docs/screenshots/` on GitHub and replace the contents of `README.md` with the code above, every image will display automatically on the repository homepage.
